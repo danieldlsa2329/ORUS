@@ -12,6 +12,13 @@ Empresa peruana de servicios de inteligencia artificial para empresas, fundada p
 - Diseñar el proceso antes de automatizarlo. Agentes solo cuando su autonomía aporte una ventaja concreta frente a un flujo simple.
 - Procesos que afectan dinero, precios, compromisos comerciales o datos sensibles llevan revisión humana.
 
+## Stack técnico (ver docs/herramientas-github.md)
+- WhatsApp: solo Cloud API oficial de Meta. Prohibido Baileys, whatsapp-web.js o cualquier cliente no oficial en proyectos de clientes.
+- Automatizaciones: Activepieces (núcleo MIT). n8n solo si el cliente lo aloja.
+- Agentes: Claude Agent SDK, solo cuando haya un caso que lo justifique.
+- Skills de Claude Code: anthropics/skills (documentos, MCP).
+- Antes de adoptar una dependencia nueva: revisar licencia y si permite operar para clientes.
+
 ## Estructura
 - `docs/` — documento maestro, decisiones, investigación.
 - `demos/` — prototipos demostrables (datos ficticios).
