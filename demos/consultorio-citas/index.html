@@ -5,18 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Consultorio Demo · Citas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
 /* VOICE: calma, cercana, clara — un consultorio que responde a tiempo
    IDEA: la sala de espera que nunca cierra: el chat del paciente y la agenda de la psicóloga, lado a lado
    PICTURE: un teléfono con el asistente funcionando + la agenda que se llena en vivo
-   COLOUR and TYPE: ciruela profundo, lila pálido, coral de acento; Young Serif + Figtree
+   COLOUR and TYPE: sistema Kelto (salvia, arena, coral); Nunito
    LAYOUT: banda héroe con teléfono y agenda, luego servicios, cómo funciona, ubicación */
-:root{color-scheme:light dark;--bg:light-dark(#f6f3fb,#17121f);--ink:light-dark(#241a33,#efe9f7);--soft:light-dark(#6b5f7c,#b6aac6);--plum:light-dark(#3b2a5a,#2a1f40);--lil:light-dark(#e9e2f5,#251d33);--card:light-dark(#ffffff,#201a2c);--line:light-dark(#ddd3ec,#3a2f4c);--coral:#ff7a59;--wa:light-dark(#efeae2,#0f0c15);--me:light-dark(#d9fdd3,#1f4b3a);--bot:light-dark(#ffffff,#2a2338)}
+:root{color-scheme:light dark;--bg:light-dark(#F3EDE3,#161d1a);--ink:light-dark(#1F2A26,#EEF2EF);--soft:light-dark(#5E6B66,#AEBBB5);--plum:light-dark(#3F6B5C,#2F5446);--lil:light-dark(#DCE8E2,#20302a);--card:light-dark(#FFFDF9,#1d2622);--line:light-dark(#E2D9CB,#33433c);--coral:#E07A5F;--wa:light-dark(#efeae2,#0f1412);--me:light-dark(#d9fdd3,#1f4b3a);--bot:light-dark(#ffffff,#24302b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Nunito,system-ui,sans-serif;font-weight:800;line-height:1.08;text-wrap:balance;margin:0}
 .band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
 button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
 .scroll{overflow-x:auto}
@@ -28,7 +28,7 @@ button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--coral)
 <style>
 .demo{background:var(--coral);color:#2a1300;font-size:14px;text-align:center;padding:8px 16px;font-weight:600}
 nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:16px max(5vw,16px);max-width:1240px;margin:0 auto}
-.brand{font-family:"Young Serif",serif;font-size:21px}.brand small{display:block;font:500 13px Figtree,sans-serif;color:var(--soft)}
+.brand{font-family:Nunito,sans-serif;font-size:21px}.brand small{display:block;font:500 13px Nunito,sans-serif;color:var(--soft)}
 nav .links{display:flex;flex-wrap:wrap;gap:18px}nav a{color:var(--ink);text-decoration:none;font-weight:500}nav a:hover{color:var(--coral)}
 </style>
 <div class="demo">Demo de muestra: consultorio, precios y horarios son ficticios. Así puede verse la página y el asistente de citas de tu consultorio.</div>
@@ -38,9 +38,9 @@ nav .links{display:flex;flex-wrap:wrap;gap:18px}nav a{color:var(--ink);text-deco
 </nav>
 
 <style>
-.hero{background:var(--plum);color:#f4eefc}
+.hero{background:var(--plum);color:#F3EDE3}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.hero h1{font-size:clamp(32px,4.6vw,52px)}.hero p{color:#d8cdea;max-width:46ch;font-size:17px}
+.hero h1{font-size:clamp(32px,4.6vw,52px)}.hero p{color:#E2D9CB;max-width:46ch;font-size:17px}
 .pts{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}.pts li{display:flex;gap:10px;align-items:baseline}.pts li::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:var(--coral);transform:translateY(-1px)}
 .stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:18px;align-items:start}
 .phone{background:#0d0a12;border-radius:34px;padding:10px;box-shadow:0 30px 60px -20px #0009,inset 0 0 0 1px #ffffff22}
@@ -58,15 +58,15 @@ nav .links{display:flex;flex-wrap:wrap;gap:18px}nav a{color:var(--ink);text-deco
 :root[data-theme=dark] #quick button{color:#7ee2cf}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) #quick button{color:#7ee2cf}}
 form.bar{display:flex;gap:8px;padding:8px 10px 10px;background:var(--wa)}
-form.bar input{flex:1;border:0;border-radius:22px;padding:11px 14px;font:16px Figtree,sans-serif;background:var(--card);color:var(--ink)}
+form.bar input{flex:1;border:0;border-radius:22px;padding:11px 14px;font:16px Nunito,sans-serif;background:var(--card);color:var(--ink)}
 form.bar button{width:44px;height:44px;border-radius:50%;border:0;background:#00a884;color:#fff;font-size:18px;flex:none}
-.agenda{background:#f8f4ff;color:#241a33;border-radius:18px;padding:16px;box-shadow:0 20px 40px -18px #0008}
-.agenda h3{font-size:20px}.agenda .sub{font-size:13px;color:#6b5f7c;margin:2px 0 12px}
-.slot{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;padding:10px 0;border-top:1px solid #ddd3ec;font-size:14px}
-.slot time{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}.slot .who{font-weight:600}.slot .det{grid-column:2;color:#6b5f7c;font-size:13px}
+.agenda{background:#FFFDF9;color:#1F2A26;border-radius:18px;padding:16px;box-shadow:0 20px 40px -18px #0008}
+.agenda h3{font-size:20px}.agenda .sub{font-size:13px;color:#5E6B66;margin:2px 0 12px}
+.slot{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;padding:10px 0;border-top:1px solid #E2D9CB;font-size:14px}
+.slot time{font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}.slot .who{font-weight:600}.slot .det{grid-column:2;color:#5E6B66;font-size:13px}
 .slot.new{background:#fff1ec;margin:0 -8px;padding:10px 8px;border-radius:10px;border-top-color:transparent;animation:in .4s}
 .tag{display:inline-block;font-size:12px;font-weight:700;background:var(--coral);color:#2a1300;border-radius:6px;padding:1px 6px;margin-left:6px}
-.stat{display:flex;justify-content:space-between;font-size:13px;color:#6b5f7c;border-top:1px solid #ddd3ec;padding-top:10px;margin-top:4px}
+.stat{display:flex;justify-content:space-between;font-size:13px;color:#5E6B66;border-top:1px solid #E2D9CB;padding-top:10px;margin-top:4px}
 @media(max-width:980px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.stage{grid-template-columns:minmax(0,1fr)}.scr{height:520px}}
 </style>
@@ -120,7 +120,7 @@ h2{font-size:clamp(28px,3.4vw,40px)}
 .how{background:var(--lil)}
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:24px;counter-reset:s}
 .st{counter-increment:s;padding-left:58px;position:relative}
-.st::before{content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font-family:"Young Serif",serif;font-size:20px}
+.st::before{content:counter(s);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;background:var(--plum);color:#fff;display:grid;place-items:center;font-family:Nunito,sans-serif;font-size:20px}
 :root[data-theme=dark] .st::before{background:var(--coral);color:#2a1300}
 .st h3{font-size:20px;margin-bottom:4px}.st p{margin:0;color:var(--soft)}
 .help{margin-top:30px;background:var(--card);border-left:4px solid var(--coral);border-radius:10px;padding:14px 18px;max-width:780px}
@@ -157,11 +157,11 @@ footer{padding:24px max(5vw,16px);font-size:13px;color:var(--soft);text-align:ce
       </dl>
     </div>
     <div class="map" aria-hidden="true">
-      <svg viewBox="0 0 400 250"><rect width="400" height="250" fill="#e9e2f5"/><g stroke="#fff" stroke-width="14"><path d="M-10 80H410M-10 180H410M90-10V260M250-10V260"/></g><g stroke="#fff" stroke-width="6"><path d="M-10 130H410M170-10V260M330-10V260"/></g><path d="M300 200c30-20 80-10 110 10v50H280z" fill="#bfe3f2"/><rect x="190" y="95" width="45" height="70" rx="6" fill="#3b2a5a" opacity=".15"/><g transform="translate(212 118)"><path d="M0 22c-9-12-16-19-16-28a16 16 0 0 1 32 0c0 9-7 16-16 28z" fill="#ff7a59"/><circle cy="-6" r="6" fill="#fff"/></g></svg>
+      <svg viewBox="0 0 400 250"><rect width="400" height="250" fill="#DCE8E2"/><g stroke="#fff" stroke-width="14"><path d="M-10 80H410M-10 180H410M90-10V260M250-10V260"/></g><g stroke="#fff" stroke-width="6"><path d="M-10 130H410M170-10V260M330-10V260"/></g><path d="M300 200c30-20 80-10 110 10v50H280z" fill="#bfe3f2"/><rect x="190" y="95" width="45" height="70" rx="6" fill="#3F6B5C" opacity=".15"/><g transform="translate(212 118)"><path d="M0 22c-9-12-16-19-16-28a16 16 0 0 1 32 0c0 9-7 16-16 28z" fill="#E07A5F"/><circle cy="-6" r="6" fill="#fff"/></g></svg>
     </div>
   </div>
 </section>
-<footer>Página demo creada como muestra de servicio. Ningún dato corresponde a un consultorio real.</footer>
+<footer><div style="font-weight:700;color:var(--ink);margin-bottom:4px"><svg viewBox="0 0 66 64" width="20" height="19" aria-hidden="true" style="vertical-align:-4px"><rect x="0" y="4" width="60" height="50" rx="16" fill="#3F6B5C"/><path d="M12 48 L10 62 L26 52 Z" fill="#3F6B5C"/><path d="M18 29 l8 8 l16 -16" fill="none" stroke="#FFFDF9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="56" cy="8" r="8" fill="#E07A5F"/></svg> Asistente instalado por Kelto</div>Página demo creada como muestra de servicio. Ningún dato corresponde a un consultorio real.</footer>
 
 <script>
 {
