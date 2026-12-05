@@ -5,6 +5,7 @@ Actualizado: 05-12-2026. Al abrir un chat nuevo en el proyecto ORUS, pega este m
 
 ## Dónde quedamos
 - **Marca:** Kelto. Lema: "IA práctica para tu negocio, sin humo". El manual de marca está en `marca/manual-de-marca.md` y como sistema de diseño "Kelto" (claude.ai/artifact/VJzjvrTKB2r62XLTQmqnqu).
+- **Catálogo por tamaño de cliente:** `ofertas/catalogo-servicios.md`. Va desde profesionales independientes hasta empresas grandes. Se vende primero a independientes y pequeños negocios.
 - **Oferta aprobada:** `ofertas/ficha-oferta-kelto-citas.md`, con piloto con garantía y permanencia mínima de 3 meses.
 - **Demo:** claude.ai/artifact/8kTQvAsM7EJ4RqnMuUcKG2, con la marca Kelto y datos ficticios.
 - **Estrategia de contenido:** `docs/estrategia-marca-y-contenido.md`. Tiene 5 pilares, web como centro, Instagram + Facebook + TikTok, y Metricool con revisión de Daniel antes de publicar.
