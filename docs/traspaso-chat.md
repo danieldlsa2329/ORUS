@@ -1,0 +1,23 @@
+# Traspaso entre chats
+Actualizado: 05-12-2026. Al abrir un chat nuevo en el proyecto ORUS, pega este mensaje:
+
+> Continuamos ORUS / Kelto. Lee primero `CLAUDE.md`, `docs/documento-maestro.md`, `docs/estrategia-marca-y-contenido.md` y `docs/traspaso-chat.md` del repositorio `danieldlsa2329/orus`. Seguimos con el siguiente paso pendiente, uno a la vez.
+
+## Dónde quedamos
+- **Marca:** Kelto. Lema: "IA práctica para tu negocio, sin humo". El manual de marca está en `marca/manual-de-marca.md` y como sistema de diseño "Kelto" (claude.ai/artifact/VJzjvrTKB2r62XLTQmqnqu).
+- **Oferta aprobada:** `ofertas/ficha-oferta-kelto-citas.md`, con piloto con garantía y permanencia mínima de 3 meses.
+- **Demo:** claude.ai/artifact/8kTQvAsM7EJ4RqnMuUcKG2, con la marca Kelto y datos ficticios.
+- **Estrategia de contenido:** `docs/estrategia-marca-y-contenido.md`. Tiene 5 pilares, web como centro, Instagram + Facebook + TikTok, y Metricool con revisión de Daniel antes de publicar.
+- **Herramientas y cuándo usar Claude Code:** `docs/herramientas-github.md`.
+
+## Próximos pasos (en orden)
+1. **B · Daniel:** crear las cuentas de Meta Business Suite (Facebook + Instagram vinculados), TikTok Business, el correo de Kelto y el número de WhatsApp Business de Kelto.
+2. **C · Claude Code:** construir la web de Kelto en Astro y publicarla gratis. Antes de publicar, pedir autorización.
+3. **D:** conectar las redes a Metricool.
+4. **E:** primer lote de 12 piezas de contenido para revisión.
+5. En paralelo: entrevistas de descubrimiento (`ventas/guia-entrevistas-descubrimiento.md`).
+
+## Pendientes de decisión de Daniel
+- Presupuesto inicial mensual.
+- Régimen tributario y RUC.
+- Dominio kelto.pe (S/ 110 al año) y registro de la marca en Indecopi: más adelante.

@@ -1,8 +1,12 @@
 # Kelto
 
-**Asistentes que cuidan tu agenda.**
+**IA práctica para tu negocio, sin humo.**
 
-Kelto es una empresa peruana que instala asistentes de WhatsApp, páginas de reserva y recordatorios automáticos para consultorios privados y pequeños negocios. La marca debe sentirse **cercana, cálida y confiable**: como una buena asistente de consultorio, no como una empresa de software.
+Kelto ayuda a negocios peruanos escépticos, sean pequeños, medianos o grandes, a entender por qué y cómo ir incorporando inteligencia artificial, con ejemplos concretos, números reales y sin promesas exageradas. Educa con contenido y vende soluciones concretas. La primera es **Kelto Citas**: asistente de WhatsApp, reservas y recordatorios para consultorios.
+
+La marca debe sentirse **cercana, cálida y confiable**: alguien que te explica la IA con paciencia y con tu propio negocio como ejemplo, no una empresa de software que te vende futuro.
+
+**Nuestra audiencia duda, y tiene razón en dudar.** No la ridiculizamos ni la asustamos ("o te subes a la IA o desapareces"). Le respondemos sus miedos con hechos y le mostramos el primer paso pequeño.
 
 Este es un sistema inicial y pequeño, creado desde cero el 05-12-2026 sin piezas previas. Contiene logo, colores, tipografía, espaciado, radios y tono de voz. Todavía no tiene componentes.
 
@@ -10,6 +14,8 @@ Este es un sistema inicial y pequeño, creado desde cero el 05-12-2026 sin pieza
 
 - **Tutea, con respeto.** "Tus pacientes reservan solos, tú atiendes tranquilo." En contratos y propuestas formales se usa "usted".
 - **Habla de resultados, no de tecnología.** Decimos "nadie se queda sin respuesta de noche", no "chatbot con IA conversacional 24/7".
+- **Reconoce la duda antes de responderla:** "Es normal desconfiar. Veamos un caso concreto."
+- **Honesto sobre los límites:** también decimos qué *no* conviene automatizar.
 - **Frases cortas y concretas, con números cuando se pueda:** "Recordatorio 24 h antes", "Instalado en 10 días hábiles".
 - **Sin promesas que no podemos medir.** No decimos "duplica tus pacientes". Sí decimos "menos inasistencias, y te lo mostramos en un informe mensual".
 - **Nunca habla de salud ni diagnostica.** Kelto organiza la agenda; lo clínico es del profesional.
@@ -19,6 +25,8 @@ Este es un sistema inicial y pequeño, creado desde cero el 05-12-2026 sin pieza
 | "Tu asistente responde mientras tú atiendes." | "Revoluciona tu consultorio con IA de última generación." |
 | "Reserva en 1 minuto, desde WhatsApp." | "Solución omnicanal disruptiva." |
 | "¿Te mostramos cómo funciona en 15 minutos?" | "¡¡No te lo pierdas!! 🚀🔥" |
+| "¿Miedo a que la IA se equivoque? Por eso una persona revisa lo importante." | "La IA lo hace todo sola, olvídate del trabajo." |
+| "Empieza por una tarea que repites todos los días." | "Si no usas IA, tu negocio va a morir." |
 
 Emojis: como máximo uno por mensaje, y solo en redes o WhatsApp (✅ 📅). Nunca en propuestas.
 

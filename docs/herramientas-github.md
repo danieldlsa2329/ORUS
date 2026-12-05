@@ -50,3 +50,36 @@ Da a Claude Code las skills de Word, PDF, Excel y PowerPoint para propuestas e i
 - github.com/chatwoot/chatwoot
 - github.com/calcom/cal.diy · github.com/calcom/cal.com
 - docs.n8n.io/sustainable-use-license
+
+---
+## Actualización 05-12-2026: redes, contenido y web
+| Herramienta | Para qué | Licencia / costo | Decisión |
+|---|---|---|---|
+| **Metricool** (conector ya conectado a Claude) | Programar en Instagram, Facebook y TikTok y medir resultados; Claude deja publicaciones **para revisión** | SaaS; [S] confirmar qué incluye el plan gratis | ✅ **Adoptar** para empezar: no requiere servidor |
+| **Canva** (conector ya conectado) | Carruseles, portadas, piezas con la marca | Cuenta de Daniel | ✅ Adoptar |
+| **Remotion** (`remotion-dev/remotion`) + skills oficiales | Videos con texto animado, hechos con código y la marca Kelto, sin cámara | Gratis para personas y empresas de hasta 3 personas, con uso comercial; al crecer, licencia de empresa | ✅ Adoptar en **Claude Code** |
+| **Astro** (`withastro/astro`) | Web rápida y estática de Kelto, con blog | MIT | ✅ Adoptar en Claude Code |
+| **GitHub Pages / Cloudflare Pages** | Publicar la web gratis | Gratis | ✅ Adoptar (requiere autorización para publicar) |
+| **Postiz** (`gitroomhq/postiz-app`) | Programador de redes autoalojado con IA y servidor MCP | AGPL-3.0: uso interno permitido; si se modifica y se ofrece como servicio, hay que publicar los cambios | 🟡 Plan B si Metricool queda corto |
+| **Mixpost Lite** (`inovector/mixpost`) | Programador autoalojado | MIT, pero Instagram y TikTok están en la versión Pro de pago | ❌ No conviene |
+
+### Instalación en tu Claude Code (laptop, carpeta ORUS)
+```
+claude plugin marketplace add anthropics/skills
+claude plugin install document-skills@anthropic-agent-skills
+claude plugin marketplace add remotion-dev/claude-code-plugin
+claude plugin install remotion@remotion
+```
+El plugin de Remotion se toma de una guía secundaria (tella.com, 27-08-2026). Si falla, la vía oficial es crear el proyecto con `npx create-video@latest --skills`.
+
+## ¿Cuándo usar Claude Code y cuándo este chat?
+| Trabajo | Dónde | Por qué |
+|---|---|---|
+| Estrategia, decisiones, textos, guiones, propuestas, contratos, investigación | **Chat** | Es conversación y documentos |
+| Manual de marca, carruseles en Canva, programar en Metricool | **Chat** | Los conectores están aquí |
+| **Web de Kelto** (Astro): construir, probar en tu laptop, publicar | **Claude Code** | Muchos archivos, servidor local, despliegue |
+| **Bot real de WhatsApp** (Cloud API), pruebas, servidor | **Claude Code** | Código que se ejecuta y se prueba |
+| **Videos con Remotion** (render en tu laptop) | **Claude Code** | Necesita Node y renderizar localmente |
+| Automatizaciones (Activepieces), scripts para reutilizar contenido | **Claude Code** | Código y configuración |
+
+Regla práctica: si el resultado es **código que corre**, va a Claude Code (abrir terminal en `Desktop\ORUS` y escribir `claude`). Si es **pensar, escribir o publicar contenido**, va al chat. Ambos leen el mismo `CLAUDE.md` y el mismo repositorio, así que no se pierde contexto.

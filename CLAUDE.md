@@ -31,5 +31,7 @@ Empresa peruana de servicios de inteligencia artificial para empresas, fundada p
 - Hipótesis 2: automatización de cotizaciones, seguimiento e informes para empresas técnicas.
 - Sin evidencia comercial todavía. Próximo paso: entrevistas de descubrimiento.
 - Marca: **Kelto** (decidida 05-12-2026; registro Indecopi y dominio después).
-- Prioridad actual: kit de ventas. Paso 1 cerrado y aprobado: `ofertas/ficha-oferta-kelto-citas.md`. Paso 2 hecho: identidad en `marca/` y demo con la marca. Paso 3: web de Kelto.
+- Posicionamiento (05-12): marca madre que educa a negocios escépticos sobre IA ("IA práctica para tu negocio, sin humo"); Kelto Citas es el primer producto. Ver `docs/estrategia-marca-y-contenido.md`.
+- Canales: web (centro), Instagram + Facebook (Meta Business Suite), TikTok, WhatsApp Business. Programación con Metricool; nada se publica sin aprobación de Daniel.
+- Prioridad actual: kit de ventas. Paso 1 cerrado y aprobado: `ofertas/ficha-oferta-kelto-citas.md`. Paso 2 hecho: identidad en `marca/` y demo con la marca. Siguiente: paso B (Daniel crea cuentas) y paso C (web en Claude Code).
 - Ver `docs/documento-maestro.md`.
