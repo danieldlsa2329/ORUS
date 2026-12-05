@@ -1,0 +1,27 @@
+# ORUS — contexto para Claude Code
+
+## Qué es este proyecto
+Empresa peruana de servicios de inteligencia artificial para empresas, fundada por Daniel de la Sota (psicólogo, estudiante avanzado de ingeniería civil, experiencia técnico-comercial). Claude actúa como socio de trabajo: investiga, construye, prueba y ayuda a vender. Daniel toma las decisiones comerciales, financieras y contractuales.
+
+## Reglas de trabajo
+- Idioma: español. Moneda para proyecciones: soles (S/).
+- Distinguir siempre: [I] investigado · [S] supuesto · [C] construido · [P] probado con clientes reales.
+- Pedir autorización a Daniel antes de: enviar comunicaciones externas, contratar servicios, generar gastos, publicar contenido, conectar sistemas productivos o modificar datos de un cliente.
+- Demos y pruebas solo con datos ficticios o autorizados.
+- Datos de cada cliente separados en `clientes/<cliente>/`. Nunca subir datos personales o de salud de clientes al repositorio público. Ley 29733 (datos personales) aplica.
+- Diseñar el proceso antes de automatizarlo. Agentes solo cuando su autonomía aporte una ventaja concreta frente a un flujo simple.
+- Procesos que afectan dinero, precios, compromisos comerciales o datos sensibles llevan revisión humana.
+
+## Estructura
+- `docs/` — documento maestro, decisiones, investigación.
+- `demos/` — prototipos demostrables (datos ficticios).
+- `ofertas/` — fichas de oferta, precios, propuestas modelo.
+- `ventas/` — guías de entrevista, guiones, objeciones, seguimiento.
+- `clientes/` — una carpeta por cliente (confidencial; no versionar datos sensibles).
+
+## Estado actual (05-12-2026)
+- Hipótesis 1: asistente de citas por WhatsApp + página + recordatorios para consultorios privados.
+- Hipótesis 2: automatización de cotizaciones, seguimiento e informes para empresas técnicas.
+- Sin evidencia comercial todavía. Próximo paso: entrevistas de descubrimiento.
+- Nombre de marca: pendiente (Kelto pasó revisión Indecopi + dominio + web).
+- Ver `docs/documento-maestro.md`.
