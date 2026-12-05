@@ -39,7 +39,7 @@ Detalle en `ofertas/ficha-oferta-kelto-citas.md`.
 - Marca Indecopi: S/ 534.99 primera clase, S/ 533.30 adicional; 25% dscto. REMYPE [I].
 - Dominio .pe: S/ 110/año [I] (no comprado).
 - Dominio holakelto.com: comprado en Hostinger el 05-12-2026 [C]. Vence 05-12-2027; renovación US$ 19.99 + US$ 3.84 de impuestos = US$ 23.83/año [I]. Renovación automática, privacidad WHOIS, bloqueo de transferencia y 2FA activados.
-- Correo con dominio: Zoho Mail Forever Free, hasta 5 buzones, S/ 0 [I]; alternativa Google Workspace Starter USD 7/usuario/mes anual [I].
+- Correo: contacto@holakelto.com en Zoho Mail Forever Free (S/ 0, hasta 5 buzones) [C, probado 05-12]. DMARC en p=none; endurecer a p=quarantine en unas semanas.
 
 ## 6. Construido
 - [C] demos/consultorio-citas: asistente simulado por reglas + agenda en vivo. No conectado a WhatsApp.
