@@ -1,5 +1,5 @@
 # Ficha de oferta: Kelto Citas
-Versión 1 · 05-12-2026 · Estado: **propuesta [S], no validada con ventas.** Los precios se ajustan según las entrevistas y las primeras objeciones.
+Versión 1.1 · 05-12-2026 · Estado: **aprobada por Daniel (precios, piloto con garantía, permanencia de 3 meses). Aún no validada con ventas [S].** Los precios se ajustan según las entrevistas y las primeras objeciones.
 
 ## 1. Cliente ideal
 - **Quién:** consultorio privado de salud o bienestar (psicología, nutrición, odontología, fisioterapia, dermatología, terapia de lenguaje) con 1 a 5 profesionales, en Lima.
@@ -40,7 +40,7 @@ Los precios no incluyen IGV; se define al formalizar (ver pendientes).
 
 **Puerta de entrada (sin costo):** diagnóstico de agenda de 30 minutos. Se mide cuántos mensajes recibe, cuánto tarda en responder y cuántas citas se pierden, y se muestra la demo. Sirve para vender y para tomar la línea base.
 
-**Opción para dudosos: piloto de 30 días.** Se paga la instalación con un 50% de anticipo. Si al día 30 no se cumple el criterio de aceptación (sección 7), se devuelve el segundo 50% o no se cobra. **[S] Decisión de Daniel:** usarlo o no según el riesgo que quiera asumir.
+**Piloto con garantía de 30 días (aprobado por Daniel):** el cliente paga 50% de la instalación al inicio. Si a los 30 días el asistente no pasa las 10 pruebas de aceptación (sección 7), no paga el otro 50%. El anticipo cubre las horas de trabajo, así que la pérdida máxima es el margen.
 
 ## 4. Qué cubre la mensualidad (trabajo recurrente real)
 - Servidor, mantenimiento y monitoreo del asistente.
