@@ -18,15 +18,19 @@ Leyenda: [I] investigado · [S] supuesto · [C] construido · [P] probado con cl
 | 05-12 | H2: cotizaciones/seguimiento/informes para empresas técnicas | Experiencia y acceso del fundador |
 | 05-12 | Marca de producto propia, paraguas | Visión de largo plazo |
 | 05-12 | Nombre pendiente; Kelto pasa Indecopi + dominio + web | Kova y Talvo descartados por choques |
+| 05-12 | **Marca: Kelto.** El registro en Indecopi y el dominio se hacen después | Prioridad: armar todo lo necesario para vender |
 
 ## 3. Evidencia comercial
 - Ninguna todavía.
 
 ## 4. Ofertas (propuestas, NO validadas)
-| | Esencial | Individual | Consultorio | Empresa |
+Detalle en `ofertas/ficha-oferta-kelto-citas.md`.
+
+| | Esencial | Individual | Consultorio | Clínica |
 |---|---|---|---|---|
-| Instalación | ~S/ 390–590 [S] | S/ 990 [S] | S/ 1,690 [S] | desde ~S/ 4,000 [S] |
-| Mensualidad | ~S/ 59 [S] | S/ 179 [S] | S/ 349 [S] | desde ~S/ 600 [S] |
+| Instalación | S/ 490 [S] | S/ 990 [S] | S/ 1,690 [S] | desde S/ 4,000 [S] |
+| Mensualidad | S/ 79 [S] | S/ 179 [S] | S/ 349 [S] | desde S/ 690 [S] |
+| Margen mensual estimado | 58% | 61% | 61% | — |
 
 ## 5. Costos preliminares
 - WhatsApp API Perú (oct-2026): S/ 0.0998 por mensaje de utilidad y servicio; 1,000 respuestas de servicio/mes gratis [I, confirmar en Meta].
