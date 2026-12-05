@@ -12,7 +12,7 @@ Actualizado: 05-12-2026. Al abrir un chat nuevo en el proyecto ORUS, pega este m
 - **Herramientas y cuándo usar Claude Code:** `docs/herramientas-github.md`.
 
 ## Próximos pasos (en orden)
-1. **B · Daniel:** dominio **holakelto.com** comprado en Hostinger (05-12). Falta: B1a asegurar el dominio, B1b correo en Zoho (contacto@holakelto.com), B2 WhatsApp Business, B3 Meta Business Suite, B4 TikTok Business. Usuario en todas las redes: @holakelto.
+1. **B · Daniel:** dominio **holakelto.com** comprado en Hostinger (05-12). B1a cerrado (dominio asegurado, renueva US$ 23.83/año). Falta: B1b correo en Zoho (contacto@holakelto.com), B2 WhatsApp Business, B3 Meta Business Suite, B4 TikTok Business. Usuario en todas las redes: @holakelto.
 2. **C · Claude Code:** construir la web de Kelto en Astro y publicarla gratis. Antes de publicar, pedir autorización.
 3. **D:** conectar las redes a Metricool.
 4. **E:** primer lote de 12 piezas de contenido para revisión.
