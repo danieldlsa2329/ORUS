@@ -31,5 +31,5 @@ Empresa peruana de servicios de inteligencia artificial para empresas, fundada p
 - Hipótesis 2: automatización de cotizaciones, seguimiento e informes para empresas técnicas.
 - Sin evidencia comercial todavía. Próximo paso: entrevistas de descubrimiento.
 - Marca: **Kelto** (decidida 05-12-2026; registro Indecopi y dominio después).
-- Prioridad actual: kit de ventas. Paso 1 cerrado y aprobado: `ofertas/ficha-oferta-kelto-citas.md`. Paso 2 en curso: identidad de Kelto.
+- Prioridad actual: kit de ventas. Paso 1 cerrado y aprobado: `ofertas/ficha-oferta-kelto-citas.md`. Paso 2 hecho: identidad en `marca/` y demo con la marca. Paso 3: web de Kelto.
 - Ver `docs/documento-maestro.md`.
