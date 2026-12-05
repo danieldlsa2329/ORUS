@@ -27,6 +27,7 @@ Empresa peruana de servicios de inteligencia artificial para empresas, fundada p
 - `clientes/` — una carpeta por cliente (confidencial; no versionar datos sensibles).
 
 ## Estado actual (05-12-2026)
+- Alcance: servicios desde profesionales independientes hasta empresas grandes (ver `ofertas/catalogo-servicios.md`); se vende primero a independientes y pequeños negocios.
 - Hipótesis 1: asistente de citas por WhatsApp + página + recordatorios para consultorios privados.
 - Hipótesis 2: automatización de cotizaciones, seguimiento e informes para empresas técnicas.
 - Sin evidencia comercial todavía. Próximo paso: entrevistas de descubrimiento.
