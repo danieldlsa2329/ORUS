@@ -12,7 +12,7 @@ Actualizado: 05-12-2026. Al abrir un chat nuevo en el proyecto ORUS, pega este m
 - **Herramientas y cuándo usar Claude Code:** `docs/herramientas-github.md`.
 
 ## Próximos pasos (en orden)
-1. **B · Daniel:** crear las cuentas de Meta Business Suite (Facebook + Instagram vinculados), TikTok Business, el correo de Kelto y el número de WhatsApp Business de Kelto.
+1. **B · Daniel:** dominio **holakelto.com** comprado en Hostinger (05-12). Falta: B1a asegurar el dominio, B1b correo en Zoho (contacto@holakelto.com), B2 WhatsApp Business, B3 Meta Business Suite, B4 TikTok Business. Usuario en todas las redes: @holakelto.
 2. **C · Claude Code:** construir la web de Kelto en Astro y publicarla gratis. Antes de publicar, pedir autorización.
 3. **D:** conectar las redes a Metricool.
 4. **E:** primer lote de 12 piezas de contenido para revisión.
@@ -21,4 +21,4 @@ Actualizado: 05-12-2026. Al abrir un chat nuevo en el proyecto ORUS, pega este m
 ## Pendientes de decisión de Daniel
 - Presupuesto inicial mensual.
 - Régimen tributario y RUC.
-- Dominio kelto.pe (S/ 110 al año) y registro de la marca en Indecopi: más adelante.
+- Registro de la marca en Indecopi: más adelante. kelto.pe no se compró.

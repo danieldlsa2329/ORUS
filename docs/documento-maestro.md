@@ -19,6 +19,7 @@ Leyenda: [I] investigado · [S] supuesto · [C] construido · [P] probado con cl
 | 05-12 | Marca de producto propia, paraguas | Visión de largo plazo |
 | 05-12 | Nombre pendiente; Kelto pasa Indecopi + dominio + web | Kova y Talvo descartados por choques |
 | 05-12 | **Marca: Kelto.** El registro en Indecopi y el dominio se hacen después | Prioridad: armar todo lo necesario para vender |
+| 05-12 | **Dominio: holakelto.com** (comprado por Daniel en Hostinger). Usuario en redes: @holakelto | Correo y web con dominio propio desde el inicio |
 
 ## 3. Evidencia comercial
 - Ninguna todavía.
@@ -36,7 +37,9 @@ Detalle en `ofertas/ficha-oferta-kelto-citas.md`.
 - WhatsApp API Perú (oct-2026): S/ 0.0998 por mensaje de utilidad y servicio; 1,000 respuestas de servicio/mes gratis [I, confirmar en Meta].
 - Operación por cliente: S/ 40–80/mes [S]. Falta: horas de instalación, soporte, retrabajo, consumo de modelo.
 - Marca Indecopi: S/ 534.99 primera clase, S/ 533.30 adicional; 25% dscto. REMYPE [I].
-- Dominio .pe: S/ 110/año [I].
+- Dominio .pe: S/ 110/año [I] (no comprado).
+- Dominio holakelto.com: comprado en Hostinger el 05-12-2026 [C]. Revisar precio de renovación.
+- Correo con dominio: Zoho Mail Forever Free, hasta 5 buzones, S/ 0 [I]; alternativa Google Workspace Starter USD 7/usuario/mes anual [I].
 
 ## 6. Construido
 - [C] demos/consultorio-citas: asistente simulado por reglas + agenda en vivo. No conectado a WhatsApp.
@@ -48,7 +51,6 @@ Detalle en `ofertas/ficha-oferta-kelto-citas.md`.
 
 ## 8. Pendientes
 - Entrevistas de descubrimiento (5 por hipótesis).
-- Repositorio GitHub.
 - Datos del fundador: horas/semana, presupuesto inicial.
 
 ## 9. Próxima acción
